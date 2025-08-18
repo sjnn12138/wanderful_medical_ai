@@ -24,6 +24,10 @@ pydantic_core~=2.27.2
 colorama~=0.4.6
 playwright~=1.51.0
 
+pandas
+openpyxl
+
+
 docker~=7.1.0
 pytest~=8.3.5
 pytest-asyncio~=0.25.3
@@ -45,3 +49,4 @@ llama-index
 sqlalchemy
 flask
 flask_cors
+sentence_transformers

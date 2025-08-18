@@ -42,7 +42,7 @@ class TextToSQLTool(BaseTool):
         except Exception as e:
             return f"SQL execution error: {str(e)}"
 
-    async def execute(self, question: str, db_path: str = 'D:\\python_CODE\\wanderful_medical_ai\\workspace\\2023-06科室绩效科室数据.sqlite', mschema_path: str = 'D:\\python_CODE\\wanderful_medical_ai\\workspace\\2023-06科室绩效科室数据.json',
+    async def execute(self, question: str, db_path: str = 'I:\\VScode\\nhfyai\\wanderful_medical_ai\\workspace\\2023-06科室绩效科室数据.sqlite', mschema_path: str = 'I:\\VScode\\nhfyai\\wanderful_medical_ai\\workspace\\2023-06科室绩效科室数据.json',
                    output_dir: str = './workspace', execute: bool = True) -> dict:
         print("begin  zhuanhuan")
         """Convert natural language question to SQL and execute"""

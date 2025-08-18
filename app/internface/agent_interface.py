@@ -36,7 +36,7 @@ async def execute_query(model: int, prompt: str):
 
               # 读取JSON文件内容
               import json
-              json_path = "D:\\python_CODE\\wanderful_medical_ai\\workspace\\2023-06科室绩效科室数据.json"
+              json_path = "I:\\VScode\\nhfyai\\wanderful_medical_ai\\workspace\\2023-06科室绩效科室数据.json"
               try:
                   with open(json_path, 'r', encoding='utf-8') as f:
                       json_content = json.load(f)
